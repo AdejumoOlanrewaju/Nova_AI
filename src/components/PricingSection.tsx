@@ -1,4 +1,3 @@
-import React from 'react'
 import { BiCheckCircle, BiChevronRight } from 'react-icons/bi'
 
 const PricingSection = () => {

@@ -1,4 +1,3 @@
-import React from 'react'
 import adminImg from "../assets/img/admin-img.jpeg"
 import adminImg2 from "../assets/img/financial-dashboard-img.jpeg"
 import { BsLightningChargeFill } from 'react-icons/bs'

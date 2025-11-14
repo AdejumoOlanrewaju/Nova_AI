@@ -1,4 +1,3 @@
-import React from 'react'
 import { BsLightningChargeFill } from "react-icons/bs";
 import adminImg from "../assets/img/admin-img.jpeg"
 const Hero = () => {
