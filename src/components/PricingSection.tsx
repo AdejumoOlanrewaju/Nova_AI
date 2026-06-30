@@ -3,14 +3,14 @@ import { BiCheckCircle, BiChevronRight } from 'react-icons/bi'
 const PricingSection = () => {
     return (
         <section className='pricing-section'>
-            <div className="max-w-7xl mx-auto">
+            <div className="md:max-w-[90%] max-w-[90rem] mx-auto">
                 <h2 className='section-title text-center'>
                     <span className='block'>Choose the Plan</span>
                     <span className='block'>That's Right For You</span>
 
                 </h2>
                 <p className='mt-5 text-gray-300 text-center mx-auto lg:max-w-4xl'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae voluptatem ex porro quidem non laboriosam deserunt beatae, necessitatibus unde tempora fuga, provident sunt? Unde neque ducimus sapiente enim ex totam.</p>
-                <div className="flex flex-wrap gap-2 items-center mt-16">
+                <div className="flex flex-wrap gap-2 items-center mt-16 justify-center">
                     <div className='price-div border border-gray-300 py-5 px-7 rounded-lg '>
                         <div>
                             <span className='text-gray-400'>Free</span>
